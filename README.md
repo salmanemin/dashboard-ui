@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-The surrounding Replit Vite configuration expects `PORT` and `BASE_PATH` to be supplied by the host environment. For a local production build, for example:
+The Vite configuration uses `PORT=5000` and `BASE_PATH=/` by default. Override these when a host requires different values. For example:
 
 ```sh
 PORT=5000 BASE_PATH=/ npm run build
